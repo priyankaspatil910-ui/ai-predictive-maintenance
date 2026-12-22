@@ -1,0 +1,105 @@
+{
+  "dataset_name": "AI4I 2020 Predictive Maintenance Dataset (Synthetic)",
+  "total_records": 10000,
+  "total_columns": 14,
+  "selected_features": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "excluded_identifiers": [
+    "UDI",
+    "Product ID"
+  ],
+  "excluded_leakage_columns": [
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "target_column": "Machine failure",
+  "class_distribution": {
+    "non_failure_0": 9661,
+    "failure_1": 339,
+    "failure_rate_percent": 3.39,
+    "non_failure_rate_percent": 96.61
+  },
+  "failure_mode_counts": {
+    "TWF": 46,
+    "HDF": 115,
+    "PWF": 95,
+    "OSF": 98,
+    "RNF": 19
+  },
+  "product_type_counts": {
+    "L": 6000,
+    "M": 2997,
+    "H": 1003
+  },
+  "numeric_feature_summary": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5,
+      "mean": 300.0049,
+      "median": 300.1,
+      "std": 2.0003
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8,
+      "mean": 310.0056,
+      "median": 310.1,
+      "std": 1.4837
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "max": 2886.0,
+      "mean": 1538.7761,
+      "median": 1503.0,
+      "std": 179.2841
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "max": 76.6,
+      "mean": 39.9869,
+      "median": 40.1,
+      "std": 9.9689
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "max": 253.0,
+      "mean": 107.951,
+      "median": 108.0,
+      "std": 63.6541
+    }
+  },
+  "data_quality_report": {
+    "initial_rows": 10000,
+    "final_rows": 10000,
+    "rows_removed_total": 0,
+    "missing_values_per_column": {
+      "UDI": 0,
+      "Product ID": 0,
+      "Type": 0,
+      "Air temperature [K]": 0,
+      "Process temperature [K]": 0,
+      "Rotational speed [rpm]": 0,
+      "Torque [Nm]": 0,
+      "Tool wear [min]": 0,
+      "Machine failure": 0,
+      "TWF": 0,
+      "HDF": 0,
+      "PWF": 0,
+      "OSF": 0,
+      "RNF": 0
+    },
+    "rows_with_missing_removed": 0,
+    "exact_duplicate_rows_removed": 0,
+    "duplicate_udi_rows_removed": 0,
+    "invalid_domain_rows_removed": 0
+  }
+}
